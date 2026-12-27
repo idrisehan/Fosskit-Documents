@@ -1,0 +1,6 @@
+- Initial release (v1.0.0)
+- Native PDF viewer with OLED invert mode, zoom, and page jump
+- Document editor for DOCX, ODT, Markdown, and Plain Text with PDF export
+- Spreadsheet grid editor for XLSX and CSV with sort, filter, and PDF export
+- Slide-by-slide PPTX viewer with embedded image support
+- Pure Black OLED, Dark, and Light themes with 6 accent palettes

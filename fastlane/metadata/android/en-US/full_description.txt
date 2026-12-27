@@ -1,0 +1,9 @@
+Fosskit Documents is a minimalist, privacy-focused, 100% offline document viewer and editor built with Kotlin and Jetpack Compose.
+
+Features:
+- PDF Viewer: Smooth scrolling, pinch-to-zoom, page jump, and pure-black OLED night reading mode.
+- Document Editor: Read and edit .docx, .md, and .txt files (plus read-only .odt), with live Markdown preview, undo/redo, find-in-document, word count, and Export to PDF.
+- Spreadsheet Editor: Scrollable 2D grid for .xlsx and .csv with cell editing, row/column addition, sorting, filtering, and Export to PDF.
+- Presentation Viewer: Slide-by-slide .pptx reader extracting text and embedded images.
+- Pure Black OLED (#000000), Dark, and Light themes with 6 accent palettes.
+- 100% offline: no INTERNET permission, zero ads, zero telemetry.
